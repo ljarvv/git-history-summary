@@ -1,0 +1,13 @@
+{
+  "name": "git-history-summary",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Summarize local Git activity by month without exposing code or contributor identities.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "git-history-summary": "cli.js" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "repository": "https://github.com/ljarvv/git-history-summary.git",
+  "files": ["cli.js", "src"]
+}
