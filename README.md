@@ -76,6 +76,6 @@ Run `npm test` from the project root. Tests use temporary repositories with fict
 
 ## Background
 
-I built this to help teams describe their engineering history before sharing files. My [software records guide at AI Data Sale](https://aidatasale.com/industries/software/) covers how Git history, support tickets and incident notes differ. I run the directory and may earn fees from buyer referrals. The tool works independently of the site.
+I built this tool for [AI Data Sale](https://aidatasale.com/) so teams can describe their engineering history before sharing files. The [software records guide](https://aidatasale.com/industries/software/) covers how Git history, support tickets and incident notes differ. I run the directory and may earn fees from buyer referrals. The tool works independently of aidatasale.com.
 
 [MIT license](LICENSE)
